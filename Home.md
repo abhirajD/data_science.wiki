@@ -5,6 +5,7 @@ Remember: DS is not a skill its a Journey!
 
 ## Web-pages
 - *40 Interview Questions*: https://www.analyticsvidhya.com/blog/2016/09/40-interview-questions-asked-at-startups-in-machine-learning-data-science/
+- *Data Science Project and Datasets* : https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
 
 
 ## Git Repos
@@ -15,6 +16,6 @@ Remember: DS is not a skill its a Journey!
 - *ML review* a superb collection of ML Content: https://github.com/mlreview/machine-learning-surveys
 - *End to End ML Pipeline* a great initeative by [Spandan Madan](https://github.com/Spandan-Madan) follow his other notebooks. They are great: https://github.com/Spandan-Madan/DeepLearningProject
 - *All Data Science Resources* : https://github.com/bulutyazilim/awesome-datascience#what-is-data-science
-- *Data Science Project and Datasets* : https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
+
 
 
