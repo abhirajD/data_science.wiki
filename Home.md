@@ -13,5 +13,5 @@ Remember: DS is not a skill its a Journey!
 - *Python Cracking the Coding interview solution* its for book Cracking the Coding Interview, 6th Edition by /Gayle Laakmann McDowell/: https://github.com/careercup/CtCI-6th-Edition-Python
 - *Dallas AI meetup notebooks*: https://github.com/pablomarin/Meetups-Data-AI-DFW
 - *ML review* a superb collection of ML Content: https://github.com/mlreview/machine-learning-surveys
-- *End to End ML Pipeline* a great initeative by [Spandan Madan](https://github.com/Spandan-Madan) FOllow his other notebooks. They are great: https://github.com/Spandan-Madan/DeepLearningProject
+- *End to End ML Pipeline* a great initeative by [Spandan Madan](https://github.com/Spandan-Madan) follow his other notebooks. They are great: https://github.com/Spandan-Madan/DeepLearningProject
 
