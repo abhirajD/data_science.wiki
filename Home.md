@@ -6,7 +6,7 @@ Remember: DS is not a skill its a Journey!
 ## Web-pages
 - *40 Interview Questions*: https://www.analyticsvidhya.com/blog/2016/09/40-interview-questions-asked-at-startups-in-machine-learning-data-science/
 - *Data Science Project and Datasets* : https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
-
+- * Basic Approach for Machine learning* : https://chrisalbon.com/
 
 ## Git Repos
 - *ML Interview*: https://github.com/ShuaiW/ml-interview
