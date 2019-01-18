@@ -4,7 +4,14 @@ Some Links to other repos and useful webpages to study DS,
 Remember: DS is not a skill its a Journey!
 
 ## Web-pages
-- https://www.analyticsvidhya.com/blog/2016/09/40-interview-questions-asked-at-startups-in-machine-learning-data-science/
+- *40 Interview Questions*: https://www.analyticsvidhya.com/blog/2016/09/40-interview-questions-asked-at-startups-in-machine-learning-data-science/
 
 
 ## Git Repos
+- *ML Interview*: https://github.com/ShuaiW/ml-interview
+- *ML INterview 2*:https://github.com/ShuaiW/data-science-question-answer
+- *Python Cracking the Coding interview solution* its for book Cracking the Coding Interview, 6th Edition by /Gayle Laakmann McDowell/: https://github.com/careercup/CtCI-6th-Edition-Python
+- *Dallas AI meetup notebooks*: https://github.com/pablomarin/Meetups-Data-AI-DFW
+- *ML review* a superb collection of ML Content: https://github.com/mlreview/machine-learning-surveys
+- *End to End ML Pipeline* a great initeative by [Spandan Madan](https://github.com/Spandan-Madan) FOllow his other notebooks. They are great: https://github.com/Spandan-Madan/DeepLearningProject
+
