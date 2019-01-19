@@ -7,7 +7,7 @@ Remember: DS is not a skill its a Journey!
 - *40 Interview Questions*: https://www.analyticsvidhya.com/blog/2016/09/40-interview-questions-asked-at-startups-in-machine-learning-data-science/
 - *Data Science Project and Datasets* : https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
 - * Basic Approach for Machine learning* : https://chrisalbon.com/
-
+- * Data Cleaning in Python* : https://www.analyticsvidhya.com/wp-content/uploads/2016/08/Data-Exploration-in-Python.pdf
 ## Git Repos
 - *ML Interview*: https://github.com/ShuaiW/ml-interview
 - *ML INterview 2*:https://github.com/ShuaiW/data-science-question-answer
